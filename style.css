@@ -1,0 +1,21 @@
+body { 
+    font-family: Arial, sans-serif; 
+    text-align: center; 
+    padding: 50px; 
+    background-color: #f0fdf4; 
+}
+
+.btn-bienvenida {
+    padding: 15px 30px;
+    font-size: 18px;
+    background-color: #16a34a;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-bienvenida:hover { 
+    background-color: #15803d; 
+}
